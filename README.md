@@ -81,5 +81,7 @@ npm run check        # lint + type check + build + সব পরীক্ষা
 - ইনপুট যাচাই ও দৈর্ঘ্য সীমা, সব ডেটা প্যারামিটারাইজড SQL দিয়ে, HTML-এ সব লেখা escape করা।
 - ফন্ট নিজের সার্ভার থেকে - কোনো ট্র্যাকিং বা বাইরের ফন্ট সার্ভিস নেই।
 - DDoS ও ভিড় সামলাতে Cloudflare CDN + রেট লিমিটিং রুল (`docs/DEPLOY.md` দেখুন)।
+
 # NyazzoBazar
+
 # NyazzoBazar
