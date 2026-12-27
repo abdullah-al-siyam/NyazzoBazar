@@ -1,0 +1,10 @@
+{
+  "name": "ন্যায্য বাজার লিমিটেড",
+  "short_name": "ন্যায্য বাজার",
+  "lang": "bn",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#0b5d63",
+  "icons": [{ "src": "/assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

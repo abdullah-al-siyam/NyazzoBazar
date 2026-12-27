@@ -1,0 +1,27 @@
+# Cloudflare Pages project settings. See DEPLOY.md for the step-by-step setup.
+name = "nyajjo-bazar"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nyajjo-bazar"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+# Work videos uploaded from the admin panel (free tier: 10 GB stored, no download charges).
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "nyajjo-bazar-media"
+
+[vars]
+# Your Zero Trust team domain, e.g. "nyajjobazar.cloudflareaccess.com"
+ACCESS_TEAM_DOMAIN = "REPLACE.cloudflareaccess.com"
+# "Application Audience (AUD) Tag" of the Access application that protects /admin and /api/admin
+ACCESS_AUD = "REPLACE_WITH_ACCESS_AUD_TAG"
+
+# Secrets (never commit them) - set with:
+#   npx wrangler pages secret put ADMIN_EMAIL        (nyajjobazaradmin@gmail.com)
+#   npx wrangler pages secret put TURNSTILE_SECRET   (from Cloudflare Turnstile)
+#   npx wrangler pages secret put IP_SALT            (any long random text)
+#   npx wrangler pages secret put PII_KEY            (openssl rand -base64 32; encrypts complaint details.
+#                                                     Keep a copy offline: without it old complaints cannot be read)
